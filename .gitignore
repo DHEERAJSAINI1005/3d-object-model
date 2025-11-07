@@ -1,0 +1,31 @@
+# Node modules
+/frontend/node_modules
+/backend/node_modules
+
+# Env files (for secrets)
+/.env*
+/frontend/.env*
+/backend/.env*
+
+# Next.js build output
+/frontend/.next/
+/frontend/out/
+/frontend/build/
+
+# Coverage and logs
+/coverage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Misc
+.DS_Store
+*.pem
+
+# Vercel
+/frontend/.vercel
+
+# TypeScript
+*.tsbuildinfo
+/frontend/next-env.d.ts
